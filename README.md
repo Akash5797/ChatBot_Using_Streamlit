@@ -14,15 +14,6 @@ Features
 - Uses NLTK's Reflections Dictionary for smart word replacements (like “I” → “you”).
 - Lightweight and Beginner-Friendly – Ideal for learning NLP basics.
 
-Project Structure
-
-
-ChatBot_Project/
-│
-├── Chatbot.py           # Terminal-based chatbot using NLTK
-├── chatbot_app.py       # Streamlit web application for chatbot
-├── README.md            # Documentation file
-
 Technologies Used
 
 - Python 3.x
